@@ -1,0 +1,16 @@
+{
+  "name": "缓坡 · 柔性训练计划",
+  "short_name": "缓坡",
+  "description": "按当天状态调整的柔性训练计划",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f2ff",
+  "theme_color": "#f6f2ff",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
